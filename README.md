@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260/vivekanope123/beginner-one-liner-laugh/rank.svg)](https://make.fun/bounty/u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260)
 [![reward](https://make.fun/badge/u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260/vivekanope123/beginner-one-liner-laugh/reward.svg)](https://make.fun/bounty/u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260?utm_source=github&utm_medium=readme&utm_campaign=u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260)
 
-A friendly one-line joke about a houseplant and its owner. The entry text, 124 of at most 200 characters:
+A friendly one-line joke about a houseplant and its owner. The entry text, 128 of at most 200 characters:
 
-> My houseplant and I have an understanding: I forget to water it, and it pretends the brown leaves are autumn arriving early.
+> My houseplant and I have an understanding: I forget to water it for a week, and it calls the brown leaves autumn and carries on.
 
 ## How it was chosen
 

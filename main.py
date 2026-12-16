@@ -15,7 +15,7 @@ SHORTLIST = [
     ('I told my suitcase there would be no holiday this year, so now I am dealing with emotional baggage.', 3, 4, 5),
 ]
 
-TEXT = 'My houseplant and I have an understanding: I forget to water it, and it pretends the brown leaves are autumn arriving early.'
+TEXT = 'My houseplant and I have an understanding: I forget to water it for a week, and it calls the brown leaves autumn and carries on.'
 
 
 def emit():
